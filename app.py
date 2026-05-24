@@ -50,5 +50,5 @@ class30 = ranckeando_tabela.head(30)
 
 salvar_json = class30.to_json()
 
-class30.to_json("top30_paraiba.json", orient='records', indent=4)
+class30.to_json("top30_paraiba.json", orient='records', indent=4,force_ascii=False)
 print("Arquivo top30_paraiba.json gerado com sucesso!")
